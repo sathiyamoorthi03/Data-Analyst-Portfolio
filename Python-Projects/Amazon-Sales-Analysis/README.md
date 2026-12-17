@@ -15,3 +15,19 @@ Analyze Amazon product data using Python.
 - Data Visualization
 - Product Rating Analysis
 - Discount Analysis
+
+## Project Files
+- amazon.csv - Dataset
+- amazon_sales.ipynb - Python Analysis
+
+## Key Analysis
+- Product Category Analysis
+- Discount Analysis
+- Product Rating Analysis
+- Price Comparison
+- Data Visualization
+
+## Conclusion
+Analyzed Amazon product data using Python
+to understand product pricing, discounts,
+ratings and category performance.
