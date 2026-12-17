@@ -31,3 +31,7 @@ Analyze Amazon product data using Python.
 Analyzed Amazon product data using Python
 to understand product pricing, discounts,
 ratings and category performance.
+
+## Project Dashboard
+
+![Amazon Sales Dashboard](image/dashboard.png)
